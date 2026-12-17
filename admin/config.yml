@@ -1,0 +1,23 @@
+backend:
+  name: github
+  repo: Summit-Head/blogStuffs
+  branch: main
+  base_url: https://your-oauth-proxy.example.com   # see step 2
+
+media_folder: "images"
+public_folder: "images"
+
+collections:
+  - name: posts
+    label: Posts
+    folder: posts
+    create: true
+    extension: md
+    format: frontmatter
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    fields:
+      - { label: Title, name: title, widget: string }
+      - { label: Date, name: date, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
+      - { label: Summary, name: summary, widget: text, required: false }
+      - { label: Tags, name: tags, widget: list, required: false }
+      - { label: Body, name: body, widget: markdown }
