@@ -2,7 +2,7 @@ backend:
   name: github
   repo: Summit-Head/blogStuffs
   branch: main
-  base_url: https://your-oauth-proxy.example.com   # see step 2
+  base_url: https://blogstuffs.dibbledap.workers.dev   # see step 2
 
 media_folder: "images"
 public_folder: "images"
